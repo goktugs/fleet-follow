@@ -1,0 +1,11 @@
+{
+  "name": "@fleet-follow/client",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "echo 'client app will be added in a later chunk'",
+    "build": "echo 'client build is not implemented yet'",
+    "test": "echo 'client tests are not implemented yet'",
+    "typecheck": "echo 'client typecheck is not implemented yet'"
+  }
+}

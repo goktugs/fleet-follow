@@ -1,0 +1,11 @@
+{
+  "name": "@fleet-follow/server",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "echo 'server app will be added in a later chunk'",
+    "build": "echo 'server build is not implemented yet'",
+    "test": "echo 'server tests are not implemented yet'",
+    "typecheck": "echo 'server typecheck is not implemented yet'"
+  }
+}

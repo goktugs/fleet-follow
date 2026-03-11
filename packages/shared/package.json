@@ -1,0 +1,10 @@
+{
+  "name": "@fleet-follow/shared",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "echo 'shared package will be added in a later chunk'",
+    "test": "echo 'shared tests are not implemented yet'",
+    "typecheck": "echo 'shared typecheck is not implemented yet'"
+  }
+}
